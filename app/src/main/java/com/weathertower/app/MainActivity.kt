@@ -1309,7 +1309,7 @@ class MainActivity : Activity() {
         val oldLat = windyLoadedLat
         val oldLon = windyLoadedLon
         if (oldLat != null && oldLon != null &&
-            kotlin.math.abs(oldLat - lat) < 0.0005 && kotlin.math.abs(oldLon - lon) < 0.0005
+            kotlin.math.abs(oldLat - lat) < 0.002 && kotlin.math.abs(oldLon - lon) < 0.002
         ) return
         windyLoadedLat = lat
         windyLoadedLon = lon
