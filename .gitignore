@@ -1,0 +1,23 @@
+# Gradle / build outputs
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+
+# Keys & secrets — 절대 커밋 금지
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.pfx
+
+# OS
+.DS_Store
+Thumbs.db

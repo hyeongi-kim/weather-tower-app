@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WeatherTower" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/light_page_bg</item>
+        <item name="android:statusBarColor">@color/light_page_bg</item>
+        <item name="android:navigationBarColor">@color/light_page_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/light_key</item>
+        <item name="colorPageBg">@color/light_page_bg</item>
+        <item name="colorCardBg">@color/light_card_bg</item>
+        <item name="colorFill">@color/light_fill</item>
+        <item name="colorText">@color/light_text</item>
+        <item name="colorQuiet">@color/light_quiet</item>
+        <item name="colorKey">@color/light_key</item>
+        <item name="colorOnKey">@color/light_on_key</item>
+        <item name="colorDivider">@color/light_divider</item>
+        <item name="colorWarnBg">@color/light_warn_bg</item>
+        <item name="colorWarn">@color/light_warn</item>
+        <item name="colorBadBg">@color/light_bad_bg</item>
+        <item name="colorBad">@color/light_bad</item>
+        <item name="colorOkBg">@color/light_ok_bg</item>
+        <item name="colorOk">@color/light_ok</item>
+        <item name="colorBlueBg">@color/light_blue_bg</item>
+        <item name="colorBlue">@color/light_blue</item>
+    </style>
+
+    <style name="Theme.WeatherTower_Dark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/dark_page_bg</item>
+        <item name="android:statusBarColor">@color/dark_page_bg</item>
+        <item name="android:navigationBarColor">@color/dark_page_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/dark_key</item>
+        <item name="colorPageBg">@color/dark_page_bg</item>
+        <item name="colorCardBg">@color/dark_card_bg</item>
+        <item name="colorFill">@color/dark_fill</item>
+        <item name="colorText">@color/dark_text</item>
+        <item name="colorQuiet">@color/dark_quiet</item>
+        <item name="colorKey">@color/dark_key</item>
+        <item name="colorOnKey">@color/dark_on_key</item>
+        <item name="colorDivider">@color/dark_divider</item>
+        <item name="colorWarnBg">@color/dark_warn_bg</item>
+        <item name="colorWarn">@color/dark_warn</item>
+        <item name="colorBadBg">@color/dark_bad_bg</item>
+        <item name="colorBad">@color/dark_bad</item>
+        <item name="colorOkBg">@color/dark_ok_bg</item>
+        <item name="colorOk">@color/dark_ok</item>
+        <item name="colorBlueBg">@color/dark_blue_bg</item>
+        <item name="colorBlue">@color/dark_blue</item>
+    </style>
+</resources>

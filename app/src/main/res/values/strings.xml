@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">날씨 관제탑</string>
+    <string name="widget_name">날씨 관제탑</string>
+    <string name="widget_description">수원 라이딩·일상 날씨를 4x2 홈 화면 카드로 보여 줍니다.</string>
+</resources>

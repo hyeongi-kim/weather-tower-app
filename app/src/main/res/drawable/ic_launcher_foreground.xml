@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- radar dish (white) -->
+    <group
+        android:pivotX="50"
+        android:pivotY="56"
+        android:rotation="-32">
+        <path
+            android:fillColor="#F8FAFC"
+            android:pathData="M34,58 a17,11 0 1,0 34,0 a17,11 0 1,0 -34,0z" />
+        <path
+            android:fillColor="#CBD9EC"
+            android:pathData="M46,67 L56,67 L61,88 L42,88 Z" />
+        <path
+            android:fillColor="#FFD166"
+            android:pathData="M50,51 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0z" />
+    </group>
+    <!-- signal arcs (amber) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,28 q9,5 7,16"
+        android:strokeColor="#FFD166"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M78,18 q14,9 10,28"
+        android:strokeColor="#FFD166"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M86,8 q19,13 13,40"
+        android:strokeColor="#FFD166"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+</vector>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light palette -->
+    <color name="light_page_bg">#F3F5F9</color>
+    <color name="light_card_bg">#FFFFFF</color>
+    <color name="light_fill">#F1F4F8</color>
+    <color name="light_text">#111318</color>
+    <color name="light_quiet">#5C6472</color>
+    <color name="light_key">#1D4ED8</color>
+    <color name="light_on_key">#FFFFFF</color>
+    <color name="light_divider">#E3E7EE</color>
+    <color name="light_warn_bg">#FEF3C7</color>
+    <color name="light_warn">#B45309</color>
+    <color name="light_bad_bg">#FFE4E6</color>
+    <color name="light_bad">#BE123C</color>
+    <color name="light_ok_bg">#E6F6F0</color>
+    <color name="light_ok">#0F7A56</color>
+    <color name="light_blue_bg">#E8F0FE</color>
+    <color name="light_blue">#1D4ED8</color>
+
+    <!-- Dark palette -->
+    <color name="dark_page_bg">#0F1218</color>
+    <color name="dark_card_bg">#191D26</color>
+    <color name="dark_fill">#222834</color>
+    <color name="dark_text">#F5F7FA</color>
+    <color name="dark_quiet">#A7B0C0</color>
+    <color name="dark_key">#60A5FA</color>
+    <color name="dark_on_key">#0B1220</color>
+    <color name="dark_divider">#2A3142</color>
+    <color name="dark_warn_bg">#3A3320</color>
+    <color name="dark_warn">#FBBF24</color>
+    <color name="dark_bad_bg">#3D2531</color>
+    <color name="dark_bad">#FB7185</color>
+    <color name="dark_ok_bg">#1C3A31</color>
+    <color name="dark_ok">#34D399</color>
+    <color name="dark_blue_bg">#1F2D42</color>
+    <color name="dark_blue">#7AB2FF</color>
+
+    <!-- Fixed hero / banner colors -->
+    <color name="hero_start">#253659</color>
+    <color name="hero_mid">#3B5B8C</color>
+    <color name="hero_end">#5578A8</color>
+    <color name="banner_warn">#D97706</color>
+    <color name="banner_danger">#DC2626</color>
+    <color name="widget_text">#F2FFFFFF</color>
+</resources>

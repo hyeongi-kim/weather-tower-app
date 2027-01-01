@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorPageBg" format="color" />
+    <attr name="colorCardBg" format="color" />
+    <attr name="colorFill" format="color" />
+    <attr name="colorText" format="color" />
+    <attr name="colorQuiet" format="color" />
+    <attr name="colorKey" format="color" />
+    <attr name="colorOnKey" format="color" />
+    <attr name="colorDivider" format="color" />
+    <attr name="colorWarnBg" format="color" />
+    <attr name="colorWarn" format="color" />
+    <attr name="colorBadBg" format="color" />
+    <attr name="colorBad" format="color" />
+    <attr name="colorOkBg" format="color" />
+    <attr name="colorOk" format="color" />
+    <attr name="colorBlueBg" format="color" />
+    <attr name="colorBlue" format="color" />
+</resources>
